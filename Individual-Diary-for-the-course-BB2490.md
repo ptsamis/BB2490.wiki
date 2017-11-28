@@ -19,3 +19,4 @@
                    Afterwards, made a list of the assemblers I judged that would be the most suitable for use in 
                    our project. The final choice of the assembler will be decided in the next meeting.
                  * Downloaded the sequence data from the project folder to my personal folder.
+                 * Edited a part of the presentation for Seminar 1.
