@@ -20,3 +20,12 @@
                    our project. The final choice of the assembler will be decided in the next meeting.
                  * Downloaded the sequence data from the project folder to my personal folder.
                  * Edited a part of the presentation for Seminar 1.
+
+# Wednesday 29/11
+Group meeting to decide the 3 most optimal assemblers for use in our project. We ruled out most of them and ended up with 3: AbySS, Velvet and SOAPdenovo. We also finalized our presentation for Seminar 1 on 30/11 and the Gannt schedule which we are going to follow during the project.
+
+# Thursday 30/11 - Seminar 1
+We attended seminar 1, where we presented our project and our plan. We also demonstrated which tools we are going to use in this timeframe. After the seminar we had a group meeting, where we searched online for more information regarding our chosen assemblers. We created a file where we stored the found information.
+
+### Individual tasks:
+I found a tutorial on how to use AbySS for assembling short reads. I read through the tutorial and followed the instructions on the webpage on how to make an assembly given certain fasta files. I made the exercise as training for the upcoming actual assembly part of the project.
