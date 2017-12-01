@@ -29,3 +29,27 @@ We attended seminar 1, where we presented our project and our plan. We also demo
 
 ### Individual tasks:
 I found a tutorial on how to use AbySS for assembling short reads. I read through the tutorial and followed the instructions on the webpage on how to make an assembly given certain fasta files. I made the exercise as training for the upcoming actual assembly part of the project.
+
+# Friday 1/12
+Group meeting where we started the assembly of p.andina genome. We tried different commands and different k-mer choice. Specifically, we tried assembling the genome using 15, 30 and 48 as k-mer sizes and we used Abyss as our assembler. After we encountered some minor problems in the creation of the sbatch file (mostly stupid mistakes!) we eventually submitted our jobs. I chose 30 k-mer length in my job and I included the following command in my sbatch file:
+
+`abyss-pe name=p_andina k=30 in='/path/SRR1817238.fastq.gz'`
+
+where
+abyss-pe: instructs the assembler to run
+name: the output file name
+k: k-mer choice
+in: input file
+
+The sbatch file was successfully submitted using the command:
+
+`sbatch -A g2017020 -t 10:00:00 -p core -n 8 -o p_andina_k_30.out sbatch_template.sh`
+
+where
+-A g2017020: specifies that the job is associated with the project 2017020
+-t 10:00:00: the total computation and compiling time
+-p core: specifies that I used a core partition
+-n 8: CPU (number of cores) that I requested
+-o p_andina_k_30.out: the output file
+
+-------------------------Results pending------------------------------
